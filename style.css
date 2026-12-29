@@ -131,3 +131,4 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:16px;color:
 .night{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .day{display:none}:root:not([data-theme=light]) .night{display:block;mix-blend-mode:screen}:root:not([data-theme=light]) .chalk{filter:invert(1) hue-rotate(180deg) contrast(1.22) brightness(.9);mix-blend-mode:screen}:root:not([data-theme=light]) .dim:not(:fullscreen){filter:brightness(.7) sepia(.1)}}
 :root[data-theme=dark] .day{display:none}:root[data-theme=dark] .night{display:block;mix-blend-mode:screen}:root[data-theme=dark] .chalk{filter:invert(1) hue-rotate(180deg) contrast(1.22) brightness(.9);mix-blend-mode:screen}:root[data-theme=dark] .dim:not(:fullscreen){filter:brightness(.7) sepia(.1)}
+.lic bdi{white-space:nowrap}.lic{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--soft)}.lic a{color:var(--green)}
