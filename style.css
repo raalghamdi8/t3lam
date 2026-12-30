@@ -1,4 +1,6 @@
-:root{color-scheme:light dark;--bg:light-dark(#fbf5e8,#161915);--ink:light-dark(#25221d,#ece5d6);--soft:light-dark(#655d50,#b2a998);--green:light-dark(#2e6b4f,#8fcda8);--wash:light-dark(#edf1e1,#1f2d25);--line:light-dark(#cbd5bd,#38493d);--fill:light-dark(#d3e0c9,#2d4a3a)}
+:root{color-scheme:light dark;--bg:#fbf5e8;--ink:#25221d;--soft:#655d50;--green:#2e6b4f;--wash:#edf1e1;--line:#cbd5bd;--fill:#d3e0c9;--hatch:#a9cbae}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161915;--ink:#ece5d6;--soft:#b2a998;--green:#8fcda8;--wash:#1f2d25;--line:#38493d;--fill:#2d4a3a;--hatch:#3d6a50}}
+:root[data-theme=dark]{--bg:#161915;--ink:#ece5d6;--soft:#b2a998;--green:#8fcda8;--wash:#1f2d25;--line:#38493d;--fill:#2d4a3a;--hatch:#3d6a50}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -35,7 +37,7 @@ ol.thread li>b{position:absolute;inset-inline-start:-24px;top:-6px;width:46px;he
 ol.thread b>*{grid-area:1/1}
 ol.thread svg{width:100%;height:100%;overflow:visible;fill:none;stroke:var(--green);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 ol.thread circle{fill:var(--bg);stroke:none}
-ol.thread .h{stroke:light-dark(#a9cbae,#3d6a50);stroke-width:1.9;opacity:.75}
+ol.thread .h{stroke:var(--hatch);stroke-width:1.9;opacity:.75}
 ol.thread .l{stroke-width:1;opacity:.6}
 ol.thread h3 a{text-decoration:none;display:block;padding-block:4px}
 ol.thread li{isolation:isolate}
