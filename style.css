@@ -104,11 +104,11 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:16px;color:
 .notes ol{margin:0;padding-inline-start:24px;list-style:arabic-indic}.notes li+li{margin-top:6px}
 .nb{white-space:nowrap}
 .terms{margin:28px 0;padding:16px clamp(16px,2.4vw,24px);border:1px solid var(--line);border-radius:12px;background:var(--wash)}
-.home .terms h2{font-size:18px;margin-bottom:8px}
-.terms p{margin:0 0 8px;font-size:16px;line-height:1.8}.terms dl+p{margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+.home .terms h2{margin-bottom:8px}
+.terms p{margin:0 0 10px}.terms dl+p{margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
 .terms dl{margin:0;display:grid;gap:6px}
-.terms dl>div{display:grid;grid-template-columns:3.6em 1fr;gap:10px;align-items:baseline;font-size:16px;line-height:1.8}
-.terms dt{font:700 16px/1.8 "El Messiri","Noto Naskh Arabic",sans-serif;color:var(--green)}
+.terms dl>div{display:grid;grid-template-columns:3.6em 1fr;gap:10px;align-items:baseline}
+.terms dt{font:700 18px/1.95 "El Messiri","Noto Naskh Arabic",sans-serif;color:var(--green)}
 .terms dd{margin:0}
 .wide .notes{margin:0 0 40px}
 .pencil{background:none;padding:0;max-width:420px;margin-inline:auto}
